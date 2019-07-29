@@ -15,7 +15,7 @@ A selection file has one InputX section for each source PDF where X is replaced 
 [General]
 DefaultOutputName=BusinessPresentation_Summary
 Description=Summary of the business presentation (v1)
-InputFilesCount=2
+InputFilesCount=3
 
 [Input1]
 InputFile=Introduction
@@ -23,5 +23,9 @@ SelectPages=1,3,5,11,17,19
 
 [Input2]
 InputFile=AdvancedTopics
-SelectPages=1,2,5,14,18,29,31,32,33
+SelectPages=1,2,5,14,18,29-33,41
+
+[Input3]
+InputFile=Financing
+SelectPages=*
 ```
