@@ -8,7 +8,7 @@ Selection files use the [INI file format](https://en.wikipedia.org/wiki/INI_file
 ## "InputX" section
 A selection file has one InputX section for each source PDF where X is replaced with an incremental index starting at 1.
 * **InputFile**: The expected name of the source PDF in the user-specified input path (without file extension).
-* **SelectPages**: A comma-separated list of page numbers you would like to include in your output PDF.
+* **SelectPages**: A comma-separated list of page numbers you would like to include in your output PDF. As of Version 1.1, you can enter page ranges such as `3-7` or include all pages of a file with `*`.
 
 ## Example
 ```ini
